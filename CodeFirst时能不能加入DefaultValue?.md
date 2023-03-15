@@ -1,0 +1,1 @@
+https://github.com/dotnetcore/FreeSql/issues/1245
